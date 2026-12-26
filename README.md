@@ -6,16 +6,16 @@ The suite includes the game client (`robo-trax`), the built-in map editor (`robo
 
 > **Note:** This repository is the public tracker for bug reports, feature requests, and player feedback. The Robo-Trax source code is maintained in a private repository.
 
-## Download & Updates
+## Updates
 
-- **Latest builds & signed Linux repos** (Debian/Ubuntu/Pop!_OS, Fedora, Arch): [novasector.net/robo-trax](https://novasector.net/robo-trax/)
+- **Website:** [novasectorengineering.com](https://novasectorengineering.com)
 - **Dev updates & build logs:** [@detrix42 on X](https://x.com/detrix42)
 
 ## Reporting a Bug
 
 Before opening a new issue, please check the [Issues](../../issues) tab to see if it has already been reported. When submitting a bug, include:
 
-- **Robo-Trax version** (e.g. `0.2.0+git668`)
+- **Robo-Trax version** (e.g. `0.2.0`)
 - **OS & distro** (e.g. Ubuntu 24.04, Fedora 42, Arch, Windows)
 - **Where it happened** (client, map editor, multiplayer lobby/server)
 - **Steps to reproduce** and what you expected vs. what actually happened
